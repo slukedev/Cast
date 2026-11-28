@@ -1,0 +1,8 @@
+// Copy to Signing.local.xcconfig (git-ignored) and replace the team id with your own.
+// Find it in Xcode under Settings > Accounts, or in your Developer ID certificate.
+//
+// A team-prefixed app group id is accepted for Developer ID signing without a
+// provisioning profile. Keep the three settings consistent.
+DEVELOPMENT_TEAM = ABCDE12345
+CODE_SIGN_IDENTITY = Developer ID Application
+APP_GROUP_ID = $(DEVELOPMENT_TEAM).app.cast.shared

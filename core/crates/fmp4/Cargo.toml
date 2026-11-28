@@ -1,0 +1,15 @@
+[package]
+name = "fmp4"
+description = "Fragmented MP4 muxer and live segmenter for H.264 and AAC"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+bytes.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

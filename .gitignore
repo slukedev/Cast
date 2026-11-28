@@ -1,0 +1,18 @@
+.DS_Store
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+build/
+build/
+.swiftpm/
+App/Cast.xcodeproj/
+App/Config/Signing.local.xcconfig
+CastKit/Sources/CastCore/Generated/
+
+# Personal agent notes and third-party skill copies, kept local
+docs/notion-notes.md
+docs/notion-skills/
+
+# Repo-local build cache used when SSD is not set
+.cache/

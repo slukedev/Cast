@@ -1,0 +1,18 @@
+// Signing for local and release builds.
+//
+// Default: ad-hoc signing, no team, so a fresh clone builds without an Apple account.
+// The app group id is the neutral "group.app.cast.shared". Cast itself runs, but macOS
+// only honors a group like this with a provisioning profile, so the Control Center control
+// and the Share extension cannot read live state in an ad-hoc build.
+//
+// For a Developer ID build (or any build with working extensions), copy
+// Signing.local.xcconfig.example to Signing.local.xcconfig (git-ignored) and fill in your team.
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+DEVELOPMENT_TEAM =
+CODE_SIGNING_ALLOWED = YES
+CODE_SIGNING_REQUIRED = YES
+APP_GROUP_ID = group.app.cast.shared
+OTHER_CODE_SIGN_FLAGS[config=Debug] = --timestamp=none
+CODE_SIGN_INJECT_BASE_ENTITLEMENTS[config=Release] = NO
+#include? "Signing.local.xcconfig"

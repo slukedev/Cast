@@ -1,0 +1,28 @@
+[package]
+name = "media-server"
+description = "LAN-only token-gated HTTP server for HLS segments and files"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+bytes.workspace = true
+thiserror.workspace = true
+tokio = { workspace = true, features = ["fs"] }
+hyper.workspace = true
+hyper-util.workspace = true
+http-body-util.workspace = true
+futures-util.workspace = true
+tokio-util = { workspace = true, features = ["io"] }
+rand.workspace = true
+libc.workspace = true
+subtle.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util"] }
+
+[lints]
+workspace = true
